@@ -1,331 +1,326 @@
-timestamp,username,source_ip,event_type,result
-2026-07-30 08:00:19,rahul,192.168.1.10,login,success
-2026-07-30 08:01:42,svc_backup,192.168.1.20,login,success
-2026-07-30 08:02:18,rahul,10.0.0.5,login,success
-2026-07-30 08:05:57,john,192.168.1.20,login,success
-2026-07-30 08:06:48,priya,10.0.0.5,login,success
-2026-07-30 08:11:43,john,10.0.0.5,login,success
-2026-07-30 08:14:45,svc_backup,192.168.1.10,login,success
-2026-07-30 08:15:46,priya,192.168.1.20,login,success
-2026-07-30 08:17:05,rahul,192.168.1.10,login,success
-2026-07-30 08:19:47,svc_backup,192.168.1.10,login,success
-2026-07-30 08:20:54,svc_backup,192.168.1.20,login,success
-2026-07-30 08:21:48,rahul,10.0.0.5,login,success
-2026-07-30 08:24:42,priya,192.168.1.20,login,success
-2026-07-30 08:25:02,priya,192.168.1.20,login,success
-2026-07-30 08:27:05,admin,192.168.1.10,login,success
-2026-07-30 08:29:40,svc_backup,192.168.1.10,login,success
-2026-07-30 08:32:01,john,192.168.1.10,login,success
-2026-07-30 08:32:51,rahul,192.168.1.20,login,success
-2026-07-30 08:36:53,rahul,10.0.0.5,login,success
-2026-07-30 08:39:06,svc_backup,192.168.1.20,login,success
-2026-07-30 08:41:48,john,192.168.1.10,login,success
-2026-07-30 08:41:48,priya,192.168.1.20,login,success
-2026-07-30 08:42:19,rahul,192.168.1.10,login,success
-2026-07-30 08:45:00,rahul,192.168.1.10,login,success
-2026-07-30 08:48:55,john,192.168.1.10,login,success
-2026-07-30 08:51:35,priya,192.168.1.10,login,success
-2026-07-30 08:51:41,svc_backup,192.168.1.10,login,success
-2026-07-30 08:52:05,admin,192.168.1.20,login,success
-2026-07-30 08:54:09,priya,10.0.0.5,login,success
-2026-07-30 08:55:43,john,192.168.1.10,login,success
-2026-07-30 08:58:32,john,192.168.1.10,login,success
-2026-07-30 08:59:15,svc_backup,192.168.1.10,login,success
-2026-07-30 09:01:39,john,192.168.1.10,login,success
-2026-07-30 09:05:24,admin,10.0.0.5,login,success
-2026-07-30 09:09:57,john,192.168.1.20,login,success
-2026-07-30 09:10:38,john,10.0.0.5,login,success
-2026-07-30 09:11:02,priya,192.168.1.20,login,success
-2026-07-30 09:12:32,priya,192.168.1.20,login,success
-2026-07-30 09:12:45,john,192.168.1.10,login,success
-2026-07-30 09:13:38,priya,10.0.0.5,login,success
-2026-07-30 09:14:29,admin,10.0.0.5,login,success
-2026-07-30 09:15:34,priya,10.0.0.5,login,success
-2026-07-30 09:17:56,priya,10.0.0.5,login,success
-2026-07-30 09:20:35,rahul,10.0.0.5,login,success
-2026-07-30 09:21:54,priya,192.168.1.10,login,success
-2026-07-30 09:22:38,john,192.168.1.20,login,success
-2026-07-30 09:22:54,rahul,10.0.0.5,login,success
-2026-07-30 09:23:26,svc_backup,10.0.0.5,login,success
-2026-07-30 09:27:46,admin,192.168.1.10,login,success
-2026-07-30 09:33:14,svc_backup,10.0.0.5,login,success
-2026-07-30 09:34:24,john,192.168.1.20,login,success
-2026-07-30 09:35:52,priya,10.0.0.5,login,success
-2026-07-30 09:35:59,priya,192.168.1.10,login,success
-2026-07-30 09:36:06,admin,192.168.1.20,login,success
-2026-07-30 09:40:00,rahul,185.44.21.10,login,failed
-2026-07-30 09:40:20,rahul,185.44.21.10,login,failed
-2026-07-30 09:40:40,rahul,185.44.21.10,login,failed
-2026-07-30 09:41:00,rahul,185.44.21.10,login,failed
-2026-07-30 09:41:20,rahul,185.44.21.10,login,failed
-2026-07-30 09:41:40,rahul,185.44.21.10,login,failed
-2026-07-30 09:42:00,rahul,185.44.21.10,login,failed
-2026-07-30 09:42:40,rahul,185.44.21.10,login,success
-2026-07-30 09:45:22,svc_backup,192.168.1.20,login,success
-2026-07-30 09:47:54,priya,192.168.1.20,login,success
-2026-07-30 09:48:27,rahul,10.0.0.5,login,success
-2026-07-30 09:48:55,rahul,10.0.0.5,login,success
-2026-07-30 09:50:24,john,192.168.1.20,login,success
-2026-07-30 09:50:37,john,192.168.1.20,login,success
-2026-07-30 09:54:01,rahul,192.168.1.10,login,success
-2026-07-30 09:56:29,john,10.0.0.5,login,success
-2026-07-30 09:57:36,priya,192.168.1.20,login,success
-2026-07-30 09:57:49,priya,192.168.1.20,login,success
-2026-07-30 10:02:47,svc_backup,10.0.0.5,login,success
-2026-07-30 10:03:15,priya,192.168.1.10,login,success
-2026-07-30 10:03:50,svc_backup,192.168.1.10,login,success
-2026-07-30 10:07:46,rahul,10.0.0.5,login,success
-2026-07-30 10:10:12,admin,10.0.0.5,login,success
-2026-07-30 10:10:39,svc_backup,192.168.1.10,login,success
-2026-07-30 10:14:42,rahul,192.168.1.20,login,success
-2026-07-30 10:19:55,john,192.168.1.20,login,success
-2026-07-30 10:21:09,priya,192.168.1.20,login,success
-2026-07-30 10:21:32,admin,192.168.1.10,login,success
-2026-07-30 10:25:04,john,192.168.1.10,login,success
-2026-07-30 10:35:31,john,192.168.1.10,login,success
-2026-07-30 10:36:15,priya,192.168.1.20,login,success
-2026-07-30 10:36:45,priya,192.168.1.10,login,success
-2026-07-30 10:37:31,rahul,10.0.0.5,login,success
-2026-07-30 10:38:04,admin,192.168.1.20,login,success
-2026-07-30 10:38:59,priya,192.168.1.10,login,success
-2026-07-30 10:40:00,admin,192.168.1.20,login,success
-2026-07-30 10:41:29,john,10.0.0.5,login,success
-2026-07-30 10:42:19,svc_backup,192.168.1.10,login,success
-2026-07-30 10:43:50,admin,10.0.0.5,login,success
-2026-07-30 10:53:42,john,192.168.1.20,login,success
-2026-07-30 11:00:46,svc_backup,10.0.0.5,login,success
-2026-07-30 11:01:56,admin,192.168.1.10,login,success
-2026-07-30 11:03:47,rahul,192.168.1.20,login,success
-2026-07-30 11:05:37,admin,10.0.0.5,login,success
-2026-07-30 11:09:12,priya,10.0.0.5,login,success
-2026-07-30 11:14:16,john,10.0.0.5,login,success
-2026-07-30 11:14:18,priya,192.168.1.10,login,success
-2026-07-30 11:15:05,priya,10.0.0.5,login,success
-2026-07-30 11:21:23,admin,192.168.1.10,login,success
-2026-07-30 11:22:27,john,10.0.0.5,login,success
-2026-07-30 11:23:04,svc_backup,10.0.0.5,login,success
-2026-07-30 11:24:53,john,10.0.0.5,login,success
-2026-07-30 11:25:45,rahul,192.168.1.20,login,success
-2026-07-30 11:34:42,rahul,10.0.0.5,login,success
-2026-07-30 11:35:45,rahul,192.168.1.10,login,success
-2026-07-30 11:36:16,john,192.168.1.10,login,success
-2026-07-30 11:36:59,svc_backup,10.0.0.5,login,success
-2026-07-30 11:38:32,admin,10.0.0.5,login,success
-2026-07-30 11:40:00,john,103.77.15.22,login,failed
-2026-07-30 11:40:20,john,103.77.15.22,login,failed
-2026-07-30 11:40:40,john,103.77.15.22,login,failed
-2026-07-30 11:40:48,rahul,192.168.1.10,login,success
-2026-07-30 11:41:00,john,103.77.15.22,login,failed
-2026-07-30 11:41:20,john,103.77.15.22,login,failed
-2026-07-30 11:41:40,john,103.77.15.22,login,failed
-2026-07-30 11:42:00,john,103.77.15.22,login,failed
-2026-07-30 11:42:40,john,103.77.15.22,login,success
-2026-07-30 11:44:11,svc_backup,192.168.1.20,login,success
-2026-07-30 11:45:28,svc_backup,192.168.1.20,login,success
-2026-07-30 11:47:12,admin,192.168.1.20,login,success
-2026-07-30 11:48:08,john,10.0.0.5,login,success
-2026-07-30 11:50:41,priya,192.168.1.20,login,success
-2026-07-30 11:51:49,svc_backup,192.168.1.20,login,success
-2026-07-30 11:52:23,priya,192.168.1.20,login,success
-2026-07-30 11:55:37,priya,192.168.1.10,login,success
-2026-07-30 11:56:07,priya,192.168.1.20,login,success
-2026-07-30 11:58:32,svc_backup,192.168.1.10,login,success
-2026-07-30 12:00:25,john,10.0.0.5,login,success
-2026-07-30 12:04:17,admin,192.168.1.10,login,success
-2026-07-30 12:04:36,admin,192.168.1.10,login,success
-2026-07-30 12:05:11,svc_backup,192.168.1.10,login,success
-2026-07-30 12:08:06,rahul,10.0.0.5,login,success
-2026-07-30 12:09:29,svc_backup,192.168.1.10,login,success
-2026-07-30 12:10:10,admin,192.168.1.20,login,success
-2026-07-30 12:10:23,rahul,192.168.1.10,login,success
-2026-07-30 12:12:37,svc_backup,192.168.1.10,login,success
-2026-07-30 12:12:47,svc_backup,10.0.0.5,login,success
-2026-07-30 12:14:12,priya,10.0.0.5,login,success
-2026-07-30 12:14:17,priya,10.0.0.5,login,success
-2026-07-30 12:22:49,rahul,192.168.1.10,login,success
-2026-07-30 12:27:11,svc_backup,192.168.1.20,login,success
-2026-07-30 12:28:10,admin,10.0.0.5,login,success
-2026-07-30 12:29:32,priya,10.0.0.5,login,success
-2026-07-30 12:29:47,svc_backup,192.168.1.20,login,success
-2026-07-30 12:30:07,john,10.0.0.5,login,success
-2026-07-30 12:30:32,admin,192.168.1.20,login,success
-2026-07-30 12:31:08,rahul,192.168.1.10,login,success
-2026-07-30 12:33:35,priya,192.168.1.20,login,success
-2026-07-30 12:34:04,priya,10.0.0.5,login,success
-2026-07-30 12:36:39,svc_backup,192.168.1.20,login,success
-2026-07-30 12:36:59,svc_backup,192.168.1.10,login,success
-2026-07-30 12:39:26,admin,192.168.1.20,login,success
-2026-07-30 12:40:02,john,10.0.0.5,login,success
-2026-07-30 12:42:35,john,10.0.0.5,login,success
-2026-07-30 12:43:49,svc_backup,192.168.1.20,login,success
-2026-07-30 12:45:29,priya,192.168.1.10,login,success
-2026-07-30 12:45:56,admin,192.168.1.10,login,success
-2026-07-30 12:46:56,svc_backup,10.0.0.5,login,success
-2026-07-30 12:49:06,priya,192.168.1.20,login,success
-2026-07-30 12:51:30,admin,192.168.1.20,login,success
-2026-07-30 12:52:15,rahul,192.168.1.20,login,success
-2026-07-30 12:55:45,rahul,10.0.0.5,login,success
-2026-07-30 12:59:44,priya,10.0.0.5,login,success
-2026-07-30 13:00:00,admin,10.0.0.5,login,failed
-2026-07-30 13:00:30,admin,10.0.0.5,login,failed
-2026-07-30 13:01:00,admin,10.0.0.5,login,failed
-2026-07-30 13:01:30,admin,10.0.0.5,login,failed
-2026-07-30 13:02:00,admin,10.0.0.5,login,failed
-2026-07-30 13:02:30,admin,10.0.0.5,login,failed
-2026-07-30 13:09:39,svc_backup,192.168.1.10,login,success
-2026-07-30 13:11:05,priya,192.168.1.10,login,success
-2026-07-30 13:11:44,admin,192.168.1.20,login,success
-2026-07-30 13:12:52,priya,192.168.1.10,login,success
-2026-07-30 13:14:38,svc_backup,192.168.1.20,login,success
-2026-07-30 13:16:42,admin,192.168.1.20,login,success
-2026-07-30 13:17:14,priya,192.168.1.10,login,success
-2026-07-30 13:21:03,john,10.0.0.5,login,success
-2026-07-30 13:21:15,rahul,192.168.1.20,login,success
-2026-07-30 13:22:13,admin,192.168.1.20,login,success
-2026-07-30 13:23:59,john,192.168.1.10,login,success
-2026-07-30 13:27:57,svc_backup,192.168.1.10,login,success
-2026-07-30 13:29:29,admin,192.168.1.20,login,success
-2026-07-30 13:30:38,rahul,192.168.1.10,login,success
-2026-07-30 13:30:54,priya,192.168.1.10,login,success
-2026-07-30 13:31:07,admin,10.0.0.5,login,success
-2026-07-30 13:31:31,john,192.168.1.10,login,success
-2026-07-30 13:32:11,admin,192.168.1.10,login,success
-2026-07-30 13:32:53,john,192.168.1.10,login,success
-2026-07-30 13:34:21,admin,192.168.1.20,login,success
-2026-07-30 13:36:17,john,192.168.1.20,login,success
-2026-07-30 13:38:39,rahul,10.0.0.5,login,success
-2026-07-30 13:40:00,john,45.91.8.14,login,failed
-2026-07-30 13:40:20,john,45.91.8.14,login,failed
-2026-07-30 13:40:35,svc_backup,192.168.1.20,login,success
-2026-07-30 13:40:40,john,45.91.8.14,login,failed
-2026-07-30 13:41:00,john,45.91.8.14,login,failed
-2026-07-30 13:41:20,john,45.91.8.14,login,failed
-2026-07-30 13:41:40,john,45.91.8.14,login,failed
-2026-07-30 13:42:00,john,45.91.8.14,login,failed
-2026-07-30 13:42:40,john,45.91.8.14,login,success
-2026-07-30 13:46:01,svc_backup,10.0.0.5,login,success
-2026-07-30 13:46:39,admin,10.0.0.5,login,success
-2026-07-30 13:48:07,rahul,192.168.1.20,login,success
-2026-07-30 13:48:11,john,192.168.1.20,login,success
-2026-07-30 13:49:00,admin,192.168.1.20,login,success
-2026-07-30 13:52:38,rahul,192.168.1.10,login,success
-2026-07-30 13:53:46,rahul,192.168.1.20,login,success
-2026-07-30 13:55:34,admin,10.0.0.5,login,success
-2026-07-30 13:58:14,john,10.0.0.5,login,success
-2026-07-30 13:59:41,svc_backup,192.168.1.20,login,success
-2026-07-30 14:03:51,rahul,192.168.1.20,login,success
-2026-07-30 14:06:13,priya,10.0.0.5,login,success
-2026-07-30 14:10:36,priya,10.0.0.5,login,success
-2026-07-30 14:10:39,admin,10.0.0.5,login,success
-2026-07-30 14:11:56,rahul,192.168.1.10,login,success
-2026-07-30 14:13:10,rahul,192.168.1.20,login,success
-2026-07-30 14:19:04,svc_backup,10.0.0.5,login,success
-2026-07-30 14:22:28,svc_backup,192.168.1.20,login,success
-2026-07-30 14:22:48,priya,10.0.0.5,login,success
-2026-07-30 14:28:00,admin,192.168.1.20,login,success
-2026-07-30 14:28:20,priya,192.168.1.20,login,success
-2026-07-30 14:28:21,john,192.168.1.20,login,success
-2026-07-30 14:28:43,priya,10.0.0.5,login,success
-2026-07-30 14:29:17,admin,10.0.0.5,login,success
-2026-07-30 14:32:12,svc_backup,10.0.0.5,login,success
-2026-07-30 14:39:54,admin,10.0.0.5,login,success
-2026-07-30 14:43:37,svc_backup,10.0.0.5,login,success
-2026-07-30 14:49:15,priya,10.0.0.5,login,success
-2026-07-30 14:50:52,svc_backup,192.168.1.10,login,success
-2026-07-30 14:50:57,john,192.168.1.10,login,success
-2026-07-30 14:52:44,rahul,10.0.0.5,login,success
-2026-07-30 14:52:46,rahul,192.168.1.10,login,success
-2026-07-30 14:54:44,priya,192.168.1.20,login,success
-2026-07-30 14:54:46,priya,192.168.1.20,login,success
-2026-07-30 14:56:31,admin,192.168.1.10,login,success
-2026-07-30 14:56:31,svc_backup,192.168.1.10,login,success
-2026-07-30 14:58:21,rahul,10.0.0.5,login,success
-2026-07-30 15:00:02,rahul,10.0.0.5,login,success
-2026-07-30 15:01:44,admin,192.168.1.20,login,success
-2026-07-30 15:03:03,priya,10.0.0.5,login,success
-2026-07-30 15:04:21,svc_backup,192.168.1.20,login,success
-2026-07-30 15:04:26,rahul,10.0.0.5,login,success
-2026-07-30 15:10:24,svc_backup,10.0.0.5,login,success
-2026-07-30 15:11:16,john,192.168.1.20,login,success
-2026-07-30 15:12:21,rahul,192.168.1.10,login,success
-2026-07-30 15:13:26,admin,10.0.0.5,login,success
-2026-07-30 15:17:35,john,192.168.1.10,login,success
-2026-07-30 15:19:19,svc_backup,10.0.0.5,login,success
-2026-07-30 15:20:50,svc_backup,10.0.0.5,login,success
-2026-07-30 15:26:00,svc_backup,10.0.0.5,login,success
-2026-07-30 15:28:53,svc_backup,10.0.0.5,login,success
-2026-07-30 15:28:56,admin,192.168.1.10,login,success
-2026-07-30 15:29:07,admin,10.0.0.5,login,success
-2026-07-30 15:30:06,svc_backup,192.168.1.20,login,success
-2026-07-30 15:32:48,john,192.168.1.10,login,success
-2026-07-30 15:33:39,svc_backup,192.168.1.20,login,success
-2026-07-30 15:33:51,svc_backup,192.168.1.10,login,success
-2026-07-30 15:37:34,admin,192.168.1.20,login,success
-2026-07-30 15:39:08,admin,192.168.1.10,login,success
-2026-07-30 15:41:58,admin,192.168.1.20,login,success
-2026-07-30 15:44:04,priya,192.168.1.20,login,success
-2026-07-30 15:44:17,rahul,192.168.1.20,login,success
-2026-07-30 15:45:05,rahul,192.168.1.20,login,success
-2026-07-30 15:45:18,admin,10.0.0.5,login,success
-2026-07-30 15:46:59,rahul,192.168.1.10,login,success
-2026-07-30 15:47:08,admin,10.0.0.5,login,success
-2026-07-30 15:49:09,rahul,192.168.1.10,login,success
-2026-07-30 15:49:39,svc_backup,192.168.1.10,login,success
-2026-07-30 15:50:34,john,192.168.1.20,login,success
-2026-07-30 15:50:45,priya,192.168.1.20,login,success
-2026-07-30 15:52:11,john,192.168.1.20,login,success
-2026-07-30 15:55:36,svc_backup,10.0.0.5,login,success
-2026-07-30 15:56:27,svc_backup,192.168.1.20,login,success
-2026-07-30 15:57:26,john,192.168.1.10,login,success
-2026-07-30 15:59:33,rahul,10.0.0.5,login,success
-2026-07-30 16:01:18,john,192.168.1.10,login,success
-2026-07-30 16:04:45,admin,192.168.1.20,login,success
-2026-07-30 16:04:51,admin,192.168.1.10,login,success
-2026-07-30 16:06:28,rahul,192.168.1.10,login,success
-2026-07-30 16:06:35,priya,192.168.1.20,login,success
-2026-07-30 16:07:41,admin,192.168.1.20,login,success
-2026-07-30 16:08:00,rahul,192.168.1.20,login,success
-2026-07-30 16:08:32,svc_backup,192.168.1.10,login,success
-2026-07-30 16:09:07,john,192.168.1.20,login,success
-2026-07-30 16:15:17,svc_backup,10.0.0.5,login,success
-2026-07-30 16:17:01,admin,192.168.1.20,login,success
-2026-07-30 16:17:13,svc_backup,192.168.1.10,login,success
-2026-07-30 16:19:14,rahul,192.168.1.20,login,success
-2026-07-30 16:19:55,svc_backup,192.168.1.10,login,success
-2026-07-30 16:22:06,john,10.0.0.5,login,success
-2026-07-30 16:23:04,svc_backup,10.0.0.5,login,success
-2026-07-30 16:23:05,admin,192.168.1.20,login,success
-2026-07-30 16:32:34,admin,192.168.1.20,login,success
-2026-07-30 16:34:37,rahul,192.168.1.10,login,success
-2026-07-30 16:39:38,priya,192.168.1.10,login,success
-2026-07-30 16:43:07,admin,10.0.0.5,login,success
-2026-07-30 16:47:42,svc_backup,192.168.1.20,login,success
-2026-07-30 16:51:41,admin,192.168.1.20,login,success
-2026-07-30 16:55:20,rahul,192.168.1.10,login,success
-2026-07-30 17:00:55,svc_backup,192.168.1.20,login,success
-2026-07-30 17:03:22,admin,10.0.0.5,login,success
-2026-07-30 17:03:35,svc_backup,192.168.1.20,login,success
-2026-07-30 17:03:58,john,10.0.0.5,login,success
-2026-07-30 17:05:49,priya,192.168.1.10,login,success
-2026-07-30 17:06:24,rahul,10.0.0.5,login,success
-2026-07-30 17:09:21,john,192.168.1.10,login,success
-2026-07-30 17:09:48,rahul,10.0.0.5,login,success
-2026-07-30 17:18:05,svc_backup,192.168.1.20,login,success
-2026-07-30 17:19:51,svc_backup,192.168.1.10,login,success
-2026-07-30 17:21:28,priya,10.0.0.5,login,success
-2026-07-30 17:23:21,rahul,10.0.0.5,login,success
-2026-07-30 17:25:09,admin,192.168.1.10,login,success
-2026-07-30 17:25:26,john,192.168.1.10,login,success
-2026-07-30 17:26:09,rahul,192.168.1.20,login,success
-2026-07-30 17:27:19,john,192.168.1.10,login,success
-2026-07-30 17:29:42,admin,192.168.1.10,login,success
-2026-07-30 17:31:48,admin,10.0.0.5,login,success
-2026-07-30 17:34:12,svc_backup,192.168.1.20,login,success
-2026-07-30 17:42:19,admin,10.0.0.5,login,success
-2026-07-30 17:44:36,admin,192.168.1.10,login,success
-2026-07-30 17:49:12,admin,192.168.1.20,login,success
-2026-07-30 17:49:43,admin,192.168.1.20,login,success
-2026-07-30 17:53:42,admin,192.168.1.10,login,success
-2026-07-30 17:53:47,svc_backup,192.168.1.10,login,success
-2026-07-30 17:55:23,admin,10.0.0.5,login,success
-2026-07-30 17:57:25,rahul,192.168.1.10,login,success
+timestamp,username,source_ip,event_type,result,device,details
+2026-07-30 02:45:00,rahul,91.203.44.7,login,success,VPN01,Successful login outside normal business hours
+2026-07-30 08:01:42,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 08:02:26,admin,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 08:09:29,john,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 08:09:57,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 08:10:33,priya,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 08:11:43,john,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 08:12:36,rahul,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 08:17:05,rahul,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 08:24:42,priya,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 08:29:24,rahul,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 08:29:40,priya,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 08:30:05,priya,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 08:32:51,rahul,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 08:36:53,rahul,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 08:40:39,john,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 08:42:19,rahul,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 08:42:22,admin,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 08:45:00,rahul,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 08:48:55,john,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 08:51:16,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 08:52:05,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 08:52:16,admin,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 08:55:12,rahul,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 08:55:35,rahul,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 08:55:43,john,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 08:59:15,john,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 09:00:00,john,185.44.21.10,login,failed,PC01,Repeated authentication failure
+2026-07-30 09:00:20,john,185.44.21.10,login,failed,PC01,Repeated authentication failure
+2026-07-30 09:00:40,john,185.44.21.10,login,failed,PC01,Repeated authentication failure
+2026-07-30 09:01:00,john,185.44.21.10,login,failed,PC01,Repeated authentication failure
+2026-07-30 09:01:20,john,185.44.21.10,login,failed,PC01,Repeated authentication failure
+2026-07-30 09:01:40,john,185.44.21.10,login,failed,PC01,Repeated authentication failure
+2026-07-30 09:02:00,john,185.44.21.10,login,failed,PC01,Repeated authentication failure
+2026-07-30 09:02:20,john,185.44.21.10,login,failed,PC01,Repeated authentication failure
+2026-07-30 09:03:00,john,185.44.21.10,login,success,PC01,Successful login after failures
+2026-07-30 09:05:24,admin,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 09:06:25,admin,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 09:09:43,priya,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 09:09:57,john,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 09:10:15,rahul,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 09:10:49,john,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 09:11:02,priya,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 09:12:32,priya,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 09:12:45,john,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 09:13:38,priya,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 09:17:56,priya,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 09:20:35,rahul,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 09:21:54,priya,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 09:22:38,john,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 09:23:30,john,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 09:30:20,rahul,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 09:32:27,john,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 09:33:14,john,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 09:36:06,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 09:41:48,priya,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 09:42:28,priya,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 09:44:05,admin,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 09:45:22,admin,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 09:46:56,priya,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 09:47:54,priya,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 09:48:55,rahul,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 09:49:15,admin,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 09:50:24,john,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 09:50:37,john,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 09:51:38,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 09:54:01,rahul,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 09:57:36,priya,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 09:57:49,priya,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 09:58:49,admin,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 09:58:56,john,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 10:02:47,priya,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 10:02:56,priya,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 10:07:29,rahul,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 10:08:08,admin,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 10:09:40,admin,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 10:10:39,john,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 10:16:51,admin,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 10:25:04,john,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 10:27:26,priya,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 10:31:41,john,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 10:32:51,rahul,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 10:34:14,admin,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 10:35:31,john,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 10:36:15,priya,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 10:36:27,priya,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 10:36:45,priya,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 10:38:59,priya,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 10:41:29,john,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 10:42:19,john,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 10:43:44,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 10:43:50,admin,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 10:48:24,john,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 10:49:16,admin,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 10:53:42,john,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 10:58:39,rahul,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 11:01:56,admin,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 11:03:19,john,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 11:03:47,rahul,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 11:04:10,priya,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 11:05:37,admin,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 11:14:18,priya,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 11:18:18,priya,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 11:20:00,john,45.91.8.14,login,failed,AUTH01,Multiple accounts targeted from same IP
+2026-07-30 11:20:20,priya,45.91.8.14,login,failed,AUTH01,Multiple accounts targeted from same IP
+2026-07-30 11:20:40,rahul,45.91.8.14,login,failed,AUTH01,Multiple accounts targeted from same IP
+2026-07-30 11:21:00,admin,45.91.8.14,login,failed,AUTH01,Multiple accounts targeted from same IP
+2026-07-30 11:21:20,finance,45.91.8.14,login,failed,AUTH01,Multiple accounts targeted from same IP
+2026-07-30 11:21:40,sales,45.91.8.14,login,failed,AUTH01,Multiple accounts targeted from same IP
+2026-07-30 11:22:27,john,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 11:23:04,priya,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 11:23:09,john,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 11:23:45,admin,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 11:28:17,priya,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 11:29:42,rahul,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 11:34:42,rahul,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 11:35:45,rahul,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 11:36:16,john,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 11:36:29,rahul,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 11:38:32,admin,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 11:41:47,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 11:44:08,admin,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 11:44:17,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 11:47:12,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 11:48:08,john,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 11:50:04,rahul,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 11:50:41,priya,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 11:51:49,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 11:56:07,priya,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 12:00:43,rahul,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 12:02:10,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 12:04:17,admin,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 12:04:36,admin,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 12:05:11,john,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 12:07:46,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 12:10:10,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 12:10:30,john,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 12:10:33,admin,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 12:11:53,john,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 12:12:47,rahul,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 12:13:12,john,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 12:14:07,admin,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 12:14:12,priya,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 12:14:17,priya,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 12:15:58,john,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 12:20:29,rahul,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 12:22:49,rahul,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 12:27:11,rahul,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 12:28:10,admin,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 12:29:32,priya,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 12:30:32,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 12:30:51,john,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 12:31:25,priya,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 12:31:59,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 12:34:04,priya,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 12:35:36,john,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 12:36:59,priya,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 12:42:49,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 12:43:49,admin,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 12:44:09,priya,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 12:45:29,priya,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 12:46:56,rahul,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 12:52:15,rahul,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 12:53:13,admin,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 12:55:45,rahul,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 12:58:32,rahul,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 13:00:00,admin,10.0.0.5,login,failed,SERVER01,Approved maintenance activity
+2026-07-30 13:00:30,admin,10.0.0.5,login,failed,SERVER01,Approved maintenance activity
+2026-07-30 13:01:00,admin,10.0.0.5,login,failed,SERVER01,Approved maintenance activity
+2026-07-30 13:01:30,admin,10.0.0.5,login,failed,SERVER01,Approved maintenance activity
+2026-07-30 13:02:00,admin,10.0.0.5,login,failed,SERVER01,Approved maintenance activity
+2026-07-30 13:02:30,admin,10.0.0.5,login,failed,SERVER01,Approved maintenance activity
+2026-07-30 13:02:35,priya,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 13:05:48,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 13:05:53,admin,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 13:06:57,john,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 13:07:29,rahul,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 13:07:32,rahul,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 13:08:54,john,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 13:09:12,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 13:12:52,priya,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 13:14:38,rahul,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 13:19:25,rahul,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 13:21:03,john,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 13:21:27,john,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 13:21:42,john,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 13:22:13,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 13:27:57,john,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 13:29:29,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 13:29:55,priya,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 13:30:38,rahul,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 13:31:31,john,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 13:32:11,admin,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 13:32:50,john,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 13:32:53,john,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 13:36:17,john,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 13:40:35,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 13:48:07,rahul,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 13:50:00,john,192.168.1.20,powershell,executed,PC02,EncodedCommand / hidden PowerShell execution
+2026-07-30 13:53:37,rahul,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 13:57:56,john,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 13:59:41,admin,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 14:03:51,rahul,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 14:06:13,priya,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 14:07:23,admin,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 14:07:36,rahul,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 14:07:54,rahul,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 14:10:36,priya,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 14:11:56,rahul,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 14:13:10,rahul,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 14:18:18,priya,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 14:19:04,rahul,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 14:22:48,priya,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 14:28:17,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 14:28:21,john,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 14:29:17,admin,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 14:29:30,john,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 14:31:39,priya,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 14:33:31,admin,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 14:40:00,john,192.168.1.20,privilege_change,success,PC02,User added to local Administrators group
+2026-07-30 14:47:41,john,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 14:50:52,john,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 14:52:17,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 14:52:46,rahul,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 14:54:44,priya,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 14:54:46,priya,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 14:57:05,priya,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 14:58:20,admin,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 14:58:21,rahul,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 15:00:02,rahul,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 15:01:44,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 15:04:26,rahul,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 15:04:56,priya,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 15:10:24,john,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 15:10:42,admin,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 15:10:52,admin,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 15:13:26,admin,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 15:13:44,admin,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 15:14:44,rahul,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 15:15:14,priya,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 15:17:35,john,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 15:18:08,admin,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 15:21:04,rahul,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 15:23:23,admin,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 15:26:00,priya,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 15:26:52,rahul,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 15:28:56,admin,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 15:30:00,priya,192.168.1.10,process,started,PC01,unknown.exe launched from temporary directory
+2026-07-30 15:30:06,admin,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 15:33:19,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 15:33:51,john,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 15:37:34,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 15:39:08,admin,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 15:39:37,rahul,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 15:41:15,admin,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 15:44:04,priya,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 15:44:17,rahul,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 15:49:09,rahul,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 15:50:34,john,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 15:52:07,priya,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 15:57:26,john,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 15:59:33,rahul,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 16:00:50,rahul,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 16:01:18,john,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 16:01:33,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 16:04:45,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 16:04:51,admin,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 16:06:28,rahul,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 16:07:41,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 16:08:32,priya,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 16:10:28,rahul,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 16:12:13,admin,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 16:14:30,priya,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 16:17:13,priya,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 16:17:52,john,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 16:19:55,john,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 16:23:05,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 16:30:40,admin,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 16:34:37,rahul,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 16:36:27,admin,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 16:37:38,john,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 16:39:17,john,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 16:39:38,priya,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 16:40:05,priya,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 16:40:47,priya,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 16:47:42,rahul,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 16:49:28,john,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 16:50:29,john,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 16:54:41,rahul,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 16:57:38,rahul,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 17:01:00,rahul,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 17:03:22,admin,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 17:03:35,rahul,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 17:03:58,john,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 17:06:08,rahul,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 17:06:24,rahul,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 17:09:21,john,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 17:09:48,rahul,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 17:10:13,rahul,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 17:11:47,priya,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 17:11:49,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 17:12:03,rahul,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 17:12:48,priya,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 17:13:53,john,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 17:16:45,rahul,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 17:18:05,admin,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 17:19:10,john,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 17:21:53,john,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 17:23:21,rahul,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 17:24:09,admin,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 17:25:09,admin,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 17:26:09,rahul,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 17:27:14,priya,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 17:28:48,priya,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 17:37:42,john,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 17:42:39,john,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 17:44:36,admin,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 17:49:43,admin,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 17:50:12,rahul,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 17:50:40,john,192.168.1.10,login,success,PC01,Normal business activity
+2026-07-30 17:53:47,john,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 17:55:23,admin,10.0.0.5,login,success,PC01,Normal business activity
+2026-07-30 17:57:09,priya,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 17:57:36,rahul,192.168.1.20,login,success,PC01,Normal business activity
+2026-07-30 17:58:27,admin,192.168.1.20,login,success,PC01,Normal business activity

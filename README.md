@@ -11,8 +11,6 @@ The project analyzes simulated security logs and identifies suspicious authentic
 Security teams can receive thousands of security events every day. A major challenge for SOC analysts is distinguishing genuine threats from legitimate activity.
 
 This project demonstrates a simplified SIEM detection pipeline:
-
-
 Security Logs
       ↓
 Log Analysis

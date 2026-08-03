@@ -12,7 +12,7 @@ Security teams can receive thousands of security events every day. A major chall
 
 This project demonstrates a simplified SIEM detection pipeline:
 
-```text
+
 Security Logs
       ↓
 Log Analysis

@@ -1,4 +1,4 @@
-# 🛡️ SIEM Alert Noise Reduction & Detection Platform
+#  SIEM Alert Noise Reduction & Detection Platform
 
 A Python-based Security Information and Event Management (SIEM) project designed to detect common cybersecurity attack patterns, assign risk scores, reduce false-positive alerts, and provide a SOC-style monitoring dashboard for security analysts.
 
@@ -6,7 +6,7 @@ The project analyzes simulated security logs and identifies suspicious authentic
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 Security teams can receive thousands of security events every day. A major challenge for SOC analysts is distinguishing genuine threats from legitimate activity.
 
@@ -27,8 +27,8 @@ SOC Dashboard
       ↓
 Incident Investigation
 
-🚀 Features
-🔍 Security Detection
+ Features
+ Security Detection
 
 The detection engine identifies:
 
@@ -38,7 +38,7 @@ After-Hours Login
 Suspicious PowerShell execution
 Privilege Escalation
 Suspicious Processes / Malware indicators
-🎯 False-Positive Reduction
+ False-Positive Reduction
 
 The system attempts to reduce unnecessary alerts by considering:
 
@@ -48,7 +48,7 @@ Approved administrative activity
 Alert deduplication
 Risk scoring
 
-📊 Risk Scoring
+ Risk Scoring
 Each detected event receives a risk score between 0 and 100.
 | Risk Score | Severity |
 | ---------- | -------- |
@@ -57,7 +57,7 @@ Each detected event receives a risk score between 0 and 100.
 | 60–79      | HIGH     |
 | 80–100     | CRITICAL |
 
-🚨 Attack Detection Scenarios
+ Attack Detection Scenarios
 1. Brute Force
 
 Detects repeated failed login attempts against the same account.
@@ -184,7 +184,7 @@ Severity:
 
 HIGH
 
-🧠 Detection Rules
+# Detection Rules
 | Rule ID   | Detection                               | Severity        |
 | --------- | --------------------------------------- | --------------- |
 | BRUTE-001 | Multiple failed logins within 5 minutes | High / Critical |
@@ -194,7 +194,7 @@ HIGH
 | PRIV-001  | Privilege escalation                    | Critical        |
 | MAL-001   | Suspicious process execution            | High            |
 
-🎯 False-Positive Reduction
+# False-Positive Reduction
 
 One of the main goals of this project is to reduce alert fatigue.
 
@@ -226,7 +226,7 @@ Risk Score:
 
 This prevents legitimate administrative activity from being treated as a critical security incident.
 
-📊 SOC Dashboard
+# SOC Dashboard
 
 The project includes a Streamlit-based SOC dashboard.
 
@@ -245,15 +245,15 @@ Alert filtering
 Detection rule overview
 MITRE ATT&CK mapping
 Incident management
-🚨 Incident Management
+# Incident Management
 
 Detected incidents can be assigned a basic investigation status:
 
-🆕 NEW
+   NEW
     ↓
-🔍 INVESTIGATING
+INVESTIGATING
     ↓
-✅ RESOLVED
+ RESOLVED
 NEW
 
 The alert has been detected but has not yet been investigated.
@@ -266,7 +266,7 @@ RESOLVED
 
 The incident has been investigated and closed.
 
-🎯 MITRE ATT&CK Mapping
+# MITRE ATT&CK Mapping
 
 The detection rules are mapped to relevant MITRE ATT&CK techniques.
 | Detection            | Technique | Tactic               |
@@ -279,7 +279,7 @@ The detection rules are mapped to relevant MITRE ATT&CK techniques.
 | Suspicious Process   | T1059     | Execution            |
 MITRE ATT&CK mappings are used as a simplified educational representation of the detection scenarios.
 
-🏗️ Project Architecture
+ # Project Architecture
                     ┌─────────────────────┐
                     │   Security Logs     │
                     │ security_logs.csv   │
@@ -324,7 +324,8 @@ MITRE ATT&CK mappings are used as a simplified educational representation of the
                     │ → RESOLVED          │
                     └─────────────────────┘
 
-📁 Project Structure
+# Project Structure
+
 siem-alert-noise-reduction/
 │
 ├── app.py
@@ -348,7 +349,7 @@ siem-alert-noise-reduction/
 └── .gitignore
     └── Git ignored files
 
-💻 Technologies Used
+# Technologies Used
 Programming
 Python 3
 Pandas
@@ -370,7 +371,7 @@ MITRE ATT&CK
 Version Control
 Git
 GitHub
-⚙️ Installation
+# Installation
 1. Clone the repository
 git clone https://github.com/abhinick/siem-alert-noise-reduction.git
 
@@ -387,19 +388,14 @@ The project was developed and tested using Python 3.x.
 
 3. Install dependencies
 
-Run:
-
-python -m pip install -r requirements.txt
-▶️ Running the Project
+Run:python -m pip install -r requirements.txt
+Running the Project
 Option 1 — Run the Detection Engine
 
-Run:
-
-python detection_engine.py
+Run:python detection_engine.py
 
 Example output:
 
-===================================
  SIEM ALERT DETECTION ENGINE
 ===================================
 
@@ -431,9 +427,7 @@ Then run:
 python detection_engine.py
 Option 3 — Launch the SOC Dashboard
 
-Run:
-
-python -m streamlit run app.py
+Run:python -m streamlit run app.py
 
 Streamlit will provide a local URL, usually:
 
@@ -441,7 +435,7 @@ http://localhost:8501
 
 Open that address in your browser.
 
-📊 Example Detection Results
+# Example Detection Results
 
 Example simulated output:
 
@@ -481,7 +475,7 @@ BRUTE-001
 Expected/Admin Activity
 LOW
 Risk Score: 0
-🔎 Example SOC Investigation
+ Example SOC Investigation
 
 A detected incident might look like:
 
@@ -513,7 +507,7 @@ RESOLVED
 
 This demonstrates a basic SOC alert-triage workflow.
 
-🧪 Testing
+# Testing
 
 The project uses simulated security events to test detection rules.
 
@@ -529,7 +523,7 @@ Legitimate administrator maintenance activity
 
 The simulated dataset allows the detection engine to be tested repeatedly without requiring a live enterprise environment.
 
-🔐 Security Considerations
+# Security Considerations
 
 This project is intended for:
 
@@ -543,7 +537,7 @@ The log data is simulated and does not represent real production security teleme
 
 No real credentials, production systems, or sensitive organizational data are required.
 
-🚧 Current Limitations
+# Current Limitations
 
 This is an educational SIEM prototype rather than a production SIEM.
 
@@ -558,7 +552,7 @@ No authentication system
 No production database
 Incident status is currently session-based
 Limited correlation between different event sources
-🔮 Future Improvements
+# Future Improvements
 
 Planned improvements include:
 
@@ -580,7 +574,8 @@ Planned improvements include:
  Elasticsearch integration
  Splunk integration
  Docker deployment
-🎓 Learning Objectives
+ 
+# Learning Objectives
 
 This project demonstrates practical understanding of:
 
@@ -598,7 +593,7 @@ Incident management
 MITRE ATT&CK
 Python security automation
 Git/GitHub
-📌 Portfolio Summary
+# Portfolio Summary
 Project
 
 SIEM Alert Noise Reduction & Detection Platform
@@ -619,7 +614,7 @@ Added MITRE ATT&CK mapping
 Created a simulated security-event generator
 Managed the project using Git and GitHub
 
-👨‍💻 Author
+# Author
 Abhishek Nishad
 Bachelor's Degree in Information Technology
 Interested in:
@@ -631,7 +626,7 @@ Detection Engineering
 SIEM
 Incident Response
 
-⭐ Project Highlights
+# Project Highlights
 6 Attack Detection Scenarios
         +
 Risk Scoring
